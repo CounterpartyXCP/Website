@@ -16,4 +16,6 @@ explorerList:
   - countertools.md
   - pepe-tools.md
   - op-return-art.md
+  - xcpets.md
+  - hondacivic.md
 ---
