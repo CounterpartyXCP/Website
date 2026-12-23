@@ -5,10 +5,10 @@ description: >-
 link: 'https://crystalsuite.com/casa-tookan-wallet/'
 logo: /images/wallets/casa-tookan.png
 features:
-  dispensers: false
+  dispensers: true
   assetCreation: false
   dex: true
-  fairminter: false
+  fairminter: true
   broadcasts: false
   dividends: false
   sweeps: false
